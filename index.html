@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kira Care – Chính sách quyền riêng tư</title>
+<meta name="description" content="Chính sách quyền riêng tư của ứng dụng Kira Care: dữ liệu thu thập, mục đích, người được xem, xóa tài khoản.">
+<style>
+  :root {
+    --bg: #fffaf6;
+    --surface: #ffffff;
+    --text: #2b2420;
+    --muted: #6b5f58;
+    --accent: #c4566b;
+    --border: #eadfd8;
+    --note-bg: #fff1e6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1c1816;
+      --surface: #262120;
+      --text: #f2ebe6;
+      --muted: #b9aca4;
+      --accent: #f08aa0;
+      --border: #3a3330;
+      --note-bg: #33282a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1c1816;
+    --surface: #262120;
+    --text: #f2ebe6;
+    --muted: #b9aca4;
+    --accent: #f08aa0;
+    --border: #3a3330;
+    --note-bg: #33282a;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 16px 64px;
+  }
+  header h1 {
+    font-size: 1.75rem;
+    line-height: 1.25;
+    margin: 0 0 4px;
+  }
+  .brand { color: var(--accent); font-weight: 700; letter-spacing: .02em; }
+  .meta { color: var(--muted); font-size: .92rem; margin: 0; }
+  .note {
+    background: var(--note-bg);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin: 20px 0 8px;
+    font-size: .95rem;
+  }
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin: 20px 0;
+  }
+  nav.toc ol { margin: 0; padding-left: 1.3em; }
+  section { margin-top: 32px; }
+  h2 {
+    font-size: 1.2rem;
+    margin: 0 0 8px;
+    scroll-margin-top: 16px;
+  }
+  ul { padding-left: 1.3em; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .table-wrap { overflow-x: auto; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .95rem;
+    background: var(--surface);
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+  }
+  th { font-weight: 600; }
+  ol.steps li { margin: 6px 0; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand">Kira Care</p>
+    <h1>Chính sách quyền riêng tư</h1>
+    <p class="meta">Phiên bản 2026-11-27 · Có hiệu lực từ 27/11/2026</p>
+  </header>
+
+  <p class="note">
+    Kira Care đang trong giai đoạn thử nghiệm. Chính sách này có thể được cập nhật; khi có thay đổi quan trọng,
+    chúng tôi sẽ báo trong ứng dụng và ghi rõ phiên bản mới ở đầu trang.
+  </p>
+
+  <p>
+    Kira Care là ứng dụng giúp các thành viên trong gia đình cùng ghi lại và theo dõi việc chăm sóc bé:
+    ai đã làm gì, lúc nào, và việc gì cần làm tiếp theo. Trang này giải thích Kira Care thu thập dữ liệu gì,
+    dùng để làm gì, ai được xem, và bạn có những quyền gì.
+  </p>
+  <p>
+    Đơn vị chịu trách nhiệm về dữ liệu: <strong>Baron</strong> – nhà phát triển cá nhân của ứng dụng Kira Care, Việt Nam.
+  </p>
+
+  <nav class="toc" aria-label="Mục lục">
+    <ol>
+      <li><a href="#thu-thap">Kira Care thu thập gì</a></li>
+      <li><a href="#giong-noi">Giọng nói: không ghi âm</a></li>
+      <li><a href="#muc-dich">Dùng dữ liệu để làm gì</a></li>
+      <li><a href="#ai-duoc-xem">Ai được xem dữ liệu</a></li>
+      <li><a href="#luu-tru">Lưu ở đâu, bên thứ ba</a></li>
+      <li><a href="#dong-y">Đồng ý của cha mẹ</a></li>
+      <li><a href="#quyen">Quyền của bạn</a></li>
+      <li><a href="#xoa-tai-khoan">Xóa tài khoản và dữ liệu</a></li>
+      <li><a href="#thoi-han">Thời gian lưu giữ</a></li>
+      <li><a href="#bao-mat">Bảo mật</a></li>
+      <li><a href="#khong-thay-bac-si">Không thay thế bác sĩ</a></li>
+      <li><a href="#thay-doi">Thay đổi chính sách</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ol>
+  </nav>
+
+  <section id="thu-thap">
+    <h2>1. Kira Care thu thập gì</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Loại dữ liệu</th><th>Cụ thể</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tài khoản</td>
+            <td>Email và tên hiển thị từ tài khoản Google khi bạn đăng nhập; mã người dùng nội bộ. Bạn có thể sửa tên hiển thị.</td>
+          </tr>
+          <tr>
+            <td>Hồ sơ của bé</td>
+            <td>Tên hoặc tên ở nhà, ngày sinh và giới tính (không bắt buộc). Một gia đình có thể có nhiều bé.</td>
+          </tr>
+          <tr>
+            <td>Thông tin gia đình</td>
+            <td>Tên gia đình, các thành viên, vai trò (Người quản lý, Người chăm, Người xem), quan hệ với bé
+              (ví dụ "Mẹ", "Bà ngoại") và cách gọi trong nhà (biệt danh) để trợ lý Kira hiểu đúng người.</td>
+          </tr>
+          <tr>
+            <td>Nhật ký chăm sóc</td>
+            <td>Những gì thành viên ghi: sữa bình, bú mẹ, hút sữa, ăn dặm, ngủ, tã, nhiệt độ, thuốc, tắm, cân đo, ghi chú;
+              kèm thời điểm, người ghi và lượt thả tim.</td>
+          </tr>
+          <tr>
+            <td>Việc cần làm / nhắc việc</td>
+            <td>Tên việc, giờ hẹn, lặp lại, người được giao, ai đã làm và lúc nào.</td>
+          </tr>
+          <tr>
+            <td>Thiết bị đã kích hoạt</td>
+            <td>Khi bạn quét mã QR trên thiết bị Kira Care: số seri, mẫu sản phẩm, ngày kích hoạt, hạn bảo hành.</td>
+          </tr>
+          <tr>
+            <td>Mã nhận thông báo</td>
+            <td>Mã do Firebase Cloud Messaging cấp cho điện thoại của bạn, chỉ khi bạn cho phép thông báo.</td>
+          </tr>
+          <tr>
+            <td>Nhật ký truy cập</td>
+            <td>Ghi lại các thao tác quan trọng trong gia đình (duyệt hoặc thu hồi thành viên, sửa hoặc xóa nhật ký,
+              đổi cách gọi, kích hoạt thiết bị) và thời điểm, để Người quản lý xem lại.</td>
+          </tr>
+          <tr>
+            <td>Các đồng ý bạn đã cho</td>
+            <td>Loại đồng ý, phiên bản chính sách và thời điểm đồng ý.</td>
+          </tr>
+          <tr>
+            <td>Nguồn biết đến app</td>
+            <td>Câu trả lời "Bạn biết Kira Care từ đâu" (không bắt buộc), để chúng tôi hiểu kênh nào hữu ích.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Kira Care <strong>không</strong> thu thập vị trí, danh bạ, tin nhắn, ảnh hay video. Camera chỉ dùng để quét mã QR và không lưu ảnh.</p>
+  </section>
+
+  <section id="giong-noi">
+    <h2>2. Giọng nói: không ghi âm, chỉ lưu chữ</h2>
+    <ul>
+      <li>Khi bạn nói với trợ lý Kira, việc nhận dạng giọng nói do <strong>dịch vụ có sẵn trên điện thoại</strong> của bạn thực hiện
+        (ví dụ dịch vụ giọng nói của Google trên Android, theo chính sách riêng của dịch vụ đó). Kira Care chỉ nhận lại phần chữ.</li>
+      <li>Kira Care <strong>không tạo, không lưu và không gửi file ghi âm</strong> lên máy chủ của mình.</li>
+      <li>Phần chữ được phân tích ngay trên điện thoại. Chỉ khi bạn xác nhận, kết quả (một dòng nhật ký hoặc một việc cần làm) mới được lưu.
+        Nội dung trò chuyện với Kira không được lưu lại.</li>
+      <li>Kira đọc câu trả lời bằng giọng đọc có sẵn của điện thoại.</li>
+    </ul>
+  </section>
+
+  <section id="muc-dich">
+    <h2>3. Dùng dữ liệu để làm gì</h2>
+    <ul>
+      <li>Để các thành viên trong cùng gia đình cùng theo dõi và chăm bé: dòng thời gian chung, tóm tắt, thống kê, việc cần làm.</li>
+      <li>Gửi thông báo khi có ghi nhận mới, khi có người xin vào gia đình, khi được duyệt, và khi đến giờ nhắc việc.
+        Có giờ yên lặng 22:00–06:00 cho thông báo nhật ký.</li>
+      <li>Quản lý bảo hành thiết bị Kira Care.</li>
+      <li>Giữ an toàn cho gia đình: nhật ký truy cập giúp biết ai đã thay đổi gì.</li>
+      <li>Hiểu chung kênh nào giúp mọi người biết đến app (câu trả lời "Biết Kira Care từ đâu").</li>
+    </ul>
+    <p><strong>Kira Care không bán dữ liệu, không hiển thị quảng cáo và không dùng dữ liệu của bé hay của gia đình để nhắm quảng cáo.</strong>
+      App không dùng công cụ quảng cáo hay theo dõi của bên thứ ba.</p>
+  </section>
+
+  <section id="ai-duoc-xem">
+    <h2>4. Ai được xem dữ liệu</h2>
+    <ul>
+      <li>Chỉ thành viên đã được Người quản lý của gia đình duyệt mới xem được thông tin của bé trong gia đình đó.</li>
+      <li><strong>Người xem</strong> chỉ xem; <strong>Người chăm</strong> xem và ghi; <strong>Người quản lý</strong> mời, duyệt và thu hồi quyền thành viên.</li>
+      <li>Khi một thành viên bị thu hồi quyền, người đó không còn xem được dữ liệu của gia đình.</li>
+      <li>Quyền truy cập được kiểm tra ngay trên máy chủ cho từng bản ghi, không chỉ trong app.</li>
+    </ul>
+  </section>
+
+  <section id="luu-tru">
+    <h2>5. Lưu ở đâu, bên thứ ba</h2>
+    <ul>
+      <li><strong>Supabase</strong> – lưu trữ dữ liệu và đăng nhập, máy chủ đặt tại <strong>Singapore</strong>
+        (dữ liệu được chuyển ra ngoài Việt Nam để lưu trữ).</li>
+      <li><strong>Google</strong> – đăng nhập bằng tài khoản Google; gửi thông báo qua Firebase Cloud Messaging;
+        phông chữ của app được tải từ Google Fonts.</li>
+      <li>Các bên này chỉ xử lý dữ liệu để cung cấp dịch vụ cho Kira Care, không được dùng cho mục đích riêng của họ theo hợp đồng dịch vụ.</li>
+      <li>Chúng tôi chỉ cung cấp dữ liệu cho cơ quan nhà nước khi pháp luật yêu cầu.</li>
+    </ul>
+  </section>
+
+  <section id="dong-y">
+    <h2>6. Đồng ý của cha mẹ</h2>
+    <p>
+      Kira Care dành cho người lớn (cha mẹ, ông bà, người thân, người chăm sóc), không dành cho trẻ em tự sử dụng.
+      Khi tạo hồ sơ bé, bạn xác nhận mình là cha mẹ hoặc người giám hộ và đồng ý để Kira Care lưu và xử lý thông tin của bé
+      theo chính sách này. Bạn xem lại các đồng ý đã cho trong mục "Quyền riêng tư &amp; tài khoản" của app.
+    </p>
+  </section>
+
+  <section id="quyen">
+    <h2>7. Quyền của bạn</h2>
+    <ul>
+      <li>Xem và sửa thông tin của mình, của bé và nhật ký ngay trong app (sửa, xóa có hoàn tác).</li>
+      <li>Người quản lý: thu hồi quyền của thành viên khác, xem nhật ký truy cập của gia đình.</li>
+      <li>Tắt thông báo bất cứ lúc nào trong cài đặt của điện thoại; khi đó mã nhận thông báo không còn được dùng.</li>
+      <li>Xóa tài khoản và dữ liệu (mục 8).</li>
+      <li>Liên hệ chúng tôi để hỏi, yêu cầu bản sao hoặc khiếu nại về dữ liệu của bạn (mục 13).</li>
+    </ul>
+  </section>
+
+  <section id="xoa-tai-khoan">
+    <h2>8. Xóa tài khoản và dữ liệu</h2>
+    <p><strong>Cách 1 – ngay trong app:</strong></p>
+    <ol class="steps">
+      <li>Mở Kira Care, chạm menu <strong>⋮</strong> trên trang chủ.</li>
+      <li>Chọn <strong>Quyền riêng tư &amp; tài khoản</strong> → <strong>Xóa tài khoản</strong>.</li>
+      <li>Gõ chữ <strong>XÓA</strong> để xác nhận. Việc xóa diễn ra ngay và không hoàn tác được.</li>
+    </ol>
+    <p><strong>Cách 2 – nếu không mở được app:</strong> gửi email tới <a href="mailto:kiracare.hotro@gmail.com">kiracare.hotro@gmail.com</a>
+      từ đúng địa chỉ Gmail bạn dùng để đăng nhập, tiêu đề "Xóa tài khoản Kira Care". Chúng tôi xác minh và xóa chậm nhất sau 30 ngày.</p>
+    <p><strong>Những gì bị xóa:</strong></p>
+    <ul>
+      <li>Tài khoản, tên hiển thị, mã nhận thông báo, các đồng ý đã cho.</li>
+      <li>Mọi gia đình bạn là Người quản lý, cùng toàn bộ dữ liệu trong đó: hồ sơ bé, nhật ký, việc cần làm, thành viên, mã mời, nhật ký truy cập.</li>
+      <li>Tư cách thành viên của bạn trong gia đình của người khác.</li>
+    </ul>
+    <p><strong>Những gì được giữ lại:</strong> nhật ký bạn đã ghi trong gia đình <em>của người khác</em> vẫn được giữ cho gia đình đó
+      (vì là lịch sử chăm sóc chung), nhưng <strong>không còn gắn với tên hay tài khoản của bạn</strong>.
+      Thiết bị đã kích hoạt trong gia đình bị xóa trở về trạng thái chưa gắn với gia đình nào (giữ số seri và hạn bảo hành).</p>
+  </section>
+
+  <section id="thoi-han">
+    <h2>9. Thời gian lưu giữ</h2>
+    <ul>
+      <li>Dữ liệu được giữ đến khi bạn xóa tài khoản. Dữ liệu của một gia đình được giữ đến khi Người quản lý của gia đình đó xóa tài khoản.</li>
+      <li>Nhật ký bị xóa trong app được ẩn đi để có thể hoàn tác, và bị xóa hẳn khi gia đình hoặc tài khoản bị xóa.</li>
+      <li>Bản sao lưu định kỳ của nhà cung cấp lưu trữ có thể còn chứa dữ liệu trong thời gian ngắn trước khi bị ghi đè.</li>
+    </ul>
+  </section>
+
+  <section id="bao-mat">
+    <h2>10. Bảo mật</h2>
+    <ul>
+      <li>Mọi dữ liệu truyền giữa app và máy chủ đều được mã hóa (HTTPS/TLS).</li>
+      <li>Mỗi bảng dữ liệu đều có quy tắc phân quyền trên máy chủ: chỉ thành viên đang hoạt động, đúng vai trò, mới đọc hoặc ghi được.</li>
+      <li>Thay đổi quyền thành viên chỉ thực hiện được qua các thao tác có kiểm tra và được ghi vào nhật ký truy cập.</li>
+    </ul>
+  </section>
+
+  <section id="khong-thay-bac-si">
+    <h2>11. Không thay thế bác sĩ</h2>
+    <p>
+      Kira Care là công cụ ghi chép và kết nối gia đình, không chẩn đoán và không tư vấn điều trị.
+      Nhiệt độ, thuốc hay cân đo chỉ được ghi lại để cả nhà cùng biết; app không đánh giá các con số này.
+      Khi bé có dấu hiệu bất thường, hãy liên hệ bác sĩ; trường hợp khẩn cấp, gọi 115.
+    </p>
+  </section>
+
+  <section id="thay-doi">
+    <h2>12. Thay đổi chính sách</h2>
+    <p>Khi chính sách thay đổi, phiên bản và ngày hiệu lực ở đầu trang sẽ được cập nhật. Với thay đổi quan trọng,
+      chúng tôi sẽ báo trong app và xin lại đồng ý nếu cần.</p>
+  </section>
+
+  <section id="lien-he">
+    <h2>13. Liên hệ</h2>
+    <p>Mọi câu hỏi về quyền riêng tư: <a href="mailto:kiracare.hotro@gmail.com">kiracare.hotro@gmail.com</a><br>
+      Baron – nhà phát triển cá nhân của Kira Care</p>
+  </section>
+
+  <footer>
+    Kira Care · Chính sách quyền riêng tư · Phiên bản 2026-11-27
+  </footer>
+</main>
+</body>
+</html>
